@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FilmRadar</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_search">Buscar</string>
+    <string name="tab_list">Mi Lista</string>
+    <string name="tab_alerts">Alertas</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="cta_add">Añadir</string>
+    <string name="filter_genre">Género</string>
+    <string name="filter_platform">Plataforma</string>
+</resources>
